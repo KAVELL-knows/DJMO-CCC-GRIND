@@ -1,0 +1,12 @@
+#Mock CCC '15 J1 - 416
+x, y = list(input().split())
+
+if len(str(x)) == 3 and len(str(y)) == 7:
+    if x == "416":
+        print("valuable")
+    elif x == "647" or x == "437":
+        print("valueless")
+    else:
+        print("invalid")
+else:
+    print("invalid")
