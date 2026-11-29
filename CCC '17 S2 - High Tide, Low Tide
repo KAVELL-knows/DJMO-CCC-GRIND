@@ -1,0 +1,26 @@
+#CCC '17 S2 - High Tide, Low Tide
+n = int(input())
+nums = list(map(int, input().split()))
+nums.sort()
+
+first_half = []
+second_half = []
+answer = []
+
+mid = (n + 1) // 2
+
+for i in range(mid):
+    first_half.append(nums[i])
+for j in range(mid, n):
+    second_half.append(nums[j])
+
+first_half.sort(reverse=True)
+
+for k in range(len(second_half)):
+    answer.append(first_half[k])
+    answer.append(second_half[k])
+
+if len(first_half) > len(second_half):
+    answer.append(first_half[-1])
+
+print(*answer)
