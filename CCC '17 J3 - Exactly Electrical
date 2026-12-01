@@ -1,0 +1,11 @@
+#CCC '17 J3 - Exactly Electrical
+x1, y1 = map(int, input().split())
+x2, y2 = map(int, input().split())
+t = int(input())
+
+dist = abs(x2 - x1) + abs(y2 - y1)
+
+if t >= dist and (t - dist) % 2 == 0:
+    print("Y")
+else:
+    print("N")
