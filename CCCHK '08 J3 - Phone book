@@ -1,0 +1,18 @@
+n = int(input())
+phonebook = {}  
+
+for _ in range(n):
+    name, number = input().split()
+    phonebook[number] = name  
+
+t = int(input())
+numbers = []
+
+for _ in range(t):
+    num = input().strip()
+    numbers.append(num)
+
+most_frequent = max(set(numbers), key=lambda x: (numbers.count(x), -int(x)))
+
+if most_frequent in phonebook:
+    print(phonebook[most_frequent])
