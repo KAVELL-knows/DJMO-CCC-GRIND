@@ -1,0 +1,8 @@
+#Mock CCC '18 Contest 3 J1 - A Sum Problem
+t = int(input())
+count = 0 
+for i in range(t):
+    n = int(input())
+    count += n 
+
+print(count)
