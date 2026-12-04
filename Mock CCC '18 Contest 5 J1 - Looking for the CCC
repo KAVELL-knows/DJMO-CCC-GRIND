@@ -1,0 +1,7 @@
+#Mock CCC '18 Contest 5 J1 - Looking for the CCC
+s = input()
+
+if "CCC" in s:
+    print("NO")
+else:
+    print("YES")
