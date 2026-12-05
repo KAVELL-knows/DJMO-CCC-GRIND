@@ -1,0 +1,11 @@
+numbers = []
+total = 0 
+
+for i in range(5):
+    a = int(input())
+    numbers.append(a)
+f = int(input())
+
+numbers.sort()
+total = numbers[1] + numbers[2] + numbers[3]
+print(total * f)
