@@ -1,0 +1,32 @@
+ngoc = input().strip()
+minh = input().strip()
+
+i = 0
+j = 0
+ngoc_eaten = 0
+minh_eaten = 0
+
+beats = {("R", "G"), ("G", "B"), ("B", "R")}
+
+while i < len(ngoc) and j < len(minh):
+    a = ngoc[i]
+    b = minh[j]
+    if a == b:
+        ngoc_eaten += 1
+        minh_eaten += 1
+        i += 1
+        j += 1
+    elif (a, b) in beats:
+        ngoc_eaten += 1
+        j += 1
+    else:
+        minh_eaten += 1
+        i += 1
+
+if i < len(ngoc):
+    ngoc_eaten += len(ngoc) - i
+elif j < len(minh):
+    minh_eaten += len(minh) - j
+
+print(ngoc_eaten)
+print(minh_eaten)
