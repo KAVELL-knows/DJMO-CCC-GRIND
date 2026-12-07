@@ -1,0 +1,25 @@
+a = int(input())
+b = int(input())
+k = int(input())
+few_or_not = int(input())
+
+difference = abs(a - b)
+seq1 = difference // k + difference % k
+
+seq2 = (difference // k) + 1 + (k - difference % k)
+
+if few_or_not == 1:
+    print(min(seq1, seq2))
+else:
+    best = min(seq1, seq2)
+    second = max(seq1, seq2)
+
+    if second == best or best + 2 < second:
+        second = best + 2
+
+    if difference // k >= 1:
+        seq3 = (difference // k - 1) + (difference % k + k)
+        if best < seq3 < second:
+            second = seq3
+
+    print(second)
