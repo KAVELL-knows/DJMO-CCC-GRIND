@@ -1,0 +1,17 @@
+import sys
+input = sys.stdin.readline
+
+t = int(input())
+most = 0
+
+for i in range(t):
+    n = int(input())
+    if n > most:
+        most = n
+
+if most > 10000:
+    print("Something is wrong with these cuteness values")
+elif most > 1000:
+    print("Cuteness by definition is similarity to Cactus")
+else:
+    print("Cuteness by definition is similarity to Carol")
