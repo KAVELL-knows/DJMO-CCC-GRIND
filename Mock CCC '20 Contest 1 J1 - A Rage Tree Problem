@@ -1,0 +1,8 @@
+#Mock CCC '20 Contest 1 J1 - A Rage Tree Problem
+
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+print(min(a, b, c, d))
+print(max(a, b, c, d))
