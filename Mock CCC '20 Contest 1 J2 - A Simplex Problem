@@ -1,0 +1,7 @@
+#Mock CCC '20 Contest 1 J2 - A Simplex Problem
+
+x = int(input())
+y = int(input())
+k = int(input())
+
+print(k * max(y, x))
