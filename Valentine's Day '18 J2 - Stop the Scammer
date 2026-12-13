@@ -1,0 +1,15 @@
+N = int(input())
+X, Y = map(int, input().split())
+
+total_sum = 0
+articles = 0
+
+while total_sum * 2 < N and X > 0:
+    total_sum += X
+    articles += 1
+    X -= Y
+
+if total_sum * 2 >= N:
+    print(articles)
+else:
+    print("RIP")
