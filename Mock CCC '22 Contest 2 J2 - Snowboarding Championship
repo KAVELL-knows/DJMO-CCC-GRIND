@@ -1,0 +1,28 @@
+data = open(0).read().split()
+n = int(data[0])
+a = int(data[1])
+b = int(data[2])
+
+AndrewA = 0
+TommyB = 0
+
+idx = 3
+for i in range(n):
+    x = int(data[idx])
+    y = int(data[idx + 1])
+    idx += 2
+    if x < a:
+        AndrewA += 1
+    else:
+        AndrewA += 2
+    if y < b:
+        TommyB += 1
+    else:
+        TommyB += 2
+
+if AndrewA < TommyB:
+    print("Andrew wins!")
+elif AndrewA > TommyB:
+    print("Tommy wins!")
+else:
+    print("Tie!")
