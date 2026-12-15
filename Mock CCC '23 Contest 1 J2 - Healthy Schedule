@@ -1,0 +1,11 @@
+#Mock CCC '23 Contest 1 J2 - Healthy Schedule
+s = int(input())
+w = int(input())
+if s < 20 or s > 23:
+    print("Unhealthy")
+elif w < 6 or w > 9:
+    print("Unhealthy")
+elif (24 - s) + w < 8 or (24 - s) + w > 10:
+    print("Unhealthy")
+else:
+    print("Healthy")    
