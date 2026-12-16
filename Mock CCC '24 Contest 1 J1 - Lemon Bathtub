@@ -1,0 +1,9 @@
+#Mock CCC '24 Contest 1 J1 - Lemon Bathtub
+
+l = int(input())
+k = int(input())
+
+if l % k == 0:
+    print(l//k)
+else:
+    print((l//k) + 1)
