@@ -1,0 +1,17 @@
+n = int(input().strip())
+s = input().strip()
+
+r_count = 0
+active_r = 0
+total = 0
+
+for ch in s:
+    if ch == 'R':
+        r_count += 1
+    elif ch == 'G':
+        active_r = r_count
+        r_count = 0
+    elif ch == 'B':
+        total += active_r
+
+print(total)
