@@ -1,0 +1,18 @@
+#Mock CCC '24 Contest 1 J2 - Simple Elo Rating System
+t, a, b, k = list(map(int, input().split()))
+outcome = list(input())
+for i in range(t):
+    if outcome[i] == "W":
+        score = 1
+    elif outcome[i] == "L":
+        score = 0
+    else:
+        score = 0.5    
+    exponent = (10 ** ((b - a)/400)) + 1
+    inverse = exponent **-1
+    factor = ((score - inverse) * k)
+    newA = a + factor
+    newB = b - factor
+    print(f"{newA:.1f} {newB:.1f}")
+    a = newA
+    b = newB
