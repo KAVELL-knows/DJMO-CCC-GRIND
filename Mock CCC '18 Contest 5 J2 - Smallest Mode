@@ -1,0 +1,20 @@
+#Mock CCC '18 Contest 5 J2 - Smallest Mode
+n = int(input())
+nums = list(map(int, input().split()))
+
+counts = {}
+for x in nums:
+    if x in counts:
+        counts[x] += 1
+    else:
+        counts[x] = 1
+
+best_val = nums[0]
+best_count = counts[best_val]
+
+for val, count in counts.items():
+    if count > best_count or (count == best_count and val < best_val):
+        best_val = val
+        best_count = count
+
+print(best_val)
