@@ -1,0 +1,7 @@
+cs = int(input())
+phil = int(input())
+
+if cs > phil:
+    print("CS452")
+elif phil > cs:
+    print("PHIL145")
