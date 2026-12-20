@@ -1,0 +1,11 @@
+n, k = map(int, input().split())
+
+if k == n:
+    ans = list(range(1, n + 1))
+else:
+    m = n - k + 1
+    cycle = list(range(2, m + 1)) + [1]
+    fixed = list(range(m + 1, n + 1))
+    ans = cycle + fixed
+
+print(*ans)
