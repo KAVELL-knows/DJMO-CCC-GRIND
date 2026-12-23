@@ -1,0 +1,7 @@
+s = input().strip()
+ans = 1
+
+for ch in set(s):
+    ans = (ans * (s.count(ch) + 1)) % 1000000007
+
+print(ans)
