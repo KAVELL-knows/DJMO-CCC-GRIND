@@ -1,0 +1,15 @@
+#CCC '18 S1 - Voronoi Villages
+
+t = int(input())
+nums = []
+lowest = float('inf')
+for i in range(t):
+    n = int(input())
+    nums.append(n)
+nums.sort()
+for i in range(1, t-1):
+    left_radius = nums[i] - nums[i-1]
+    right_radius = nums[i+1] - nums[i]
+    lowest = min((right_radius + left_radius), lowest)
+
+print(f"{lowest/2:.1f}")
