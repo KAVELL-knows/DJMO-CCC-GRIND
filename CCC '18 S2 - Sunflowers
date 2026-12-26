@@ -1,0 +1,19 @@
+n = int(input())
+grid = []
+for _ in range(n):
+    grid.append(list(map(int, input().split())))
+
+for _ in range(4):
+    valid = True
+    for r in range(n):
+        for c in range(n):
+            if r + 1 < n and grid[r][c] >= grid[r + 1][c]:
+                valid = False
+            if c + 1 < n and grid[r][c] >= grid[r][c + 1]:
+                valid = False
+    if valid:
+        break
+    grid = [[grid[n - 1 - c][r] for c in range(n)] for r in range(n)]
+
+for row in grid:
+    print(" ".join(map(str, row)))
