@@ -1,0 +1,6 @@
+#Mock CCC '20 Contest 2 S1 - Arithmetic Hybercube
+
+n = int(input())
+nums = list(map(int, input().split()))
+nums.sort()
+print(*nums)
