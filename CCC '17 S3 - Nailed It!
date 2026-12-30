@@ -1,0 +1,37 @@
+#CCC '17 S3 - Nailed It!
+n = int(input())
+nums = list(map(int, input().split()))
+
+wood_counts = {}
+
+for x in nums:
+    wood_counts[x] = wood_counts.get(x, 0) + 1
+
+hashmap = {}
+count = 0
+
+start = 2 * min(nums)
+finish = 2 * max(nums)
+
+for i in range(start, finish+1):
+    if i not in hashmap:
+        hashmap[i] = 0
+
+    for j in wood_counts:
+        k = i - j
+
+        if k in wood_counts:
+            if j < k:
+                hashmap[i] += min(wood_counts[j], wood_counts[k])
+
+            elif j == k:
+                hashmap[i] += wood_counts[j] // 2
+
+longest_fence = max(hashmap, key=hashmap.get)
+longest_fence_count = hashmap[longest_fence]
+
+for l in hashmap:
+    if hashmap[l] == longest_fence_count:
+        count += 1
+
+print(longest_fence_count, count)
